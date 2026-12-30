@@ -43,6 +43,7 @@ export const projects: Project[] = [
     tech: ["Angular", "TypeScript", "NestJS"],
     live: "https://cafe-finder-c.vercel.app/",
     repo: "https://github.com/Isko2003/cafe-finder",
+    image: "/cafe-finder.png",
     published: true,
   },
   {
